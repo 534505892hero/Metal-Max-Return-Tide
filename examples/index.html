@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>归潮 · 双人齐射训练台</title>
+<title>重装机兵 · 归潮｜双人齐射训练台</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101c20;color:#f3eee1;font:16px/1.65 system-ui,sans-serif}
 main{max-width:820px;padding:clamp(16px,5vw,55px);margin:5vh auto}
@@ -17,7 +17,7 @@ button:disabled{opacity:.45;cursor:default}output{display:block;min-height:58px;
 ol{padding-left:24px;color:#b6dad6}footer{margin-top:28px;border-top:1px solid #304b50;padding-top:16px;color:#96b1b1;font-size:14px}
 </style>
 <main>
-<header><small>归潮　/　训练台</small><em>26　灯火</em></header>
+<header><small>重装机兵 · 归潮</small><em>双人齐射训练台</em></header>
 <h1>一辆车，两道指令</h1>
 <p>驾驶员与同乘者共用弹仓。先让驾驶员齐射，再试着让同乘者发射 S-E。撤回后换一种分配方式。</p>
 <section>
@@ -27,7 +27,8 @@ ol{padding-left:24px;color:#b6dad6}footer{margin-top:28px;border-top:1px solid #
 <h2 id="turn"></h2>
 <nav><button data-action="salvo">齐射</button><button data-action="gun">主炮</button><button data-action="special">S-E</button><button data-action="mg">副炮</button><button id="undo">撤回</button></nav>
 <output role="status" id="notice"></output><ol id="orders"></ol>
-<footer>此处只演示预留与撤回。调用游戏的驾驶员绑定、齐射报价与弹仓计算，不写入存档。</footer>
+<footer>《重装机兵 · 归潮》是非官方 3D 同人重制版。完整游戏中，你可以驾驶不同车型、改装武器，和队友同乘作战。这里用游戏中的弹药计算规则演示指令预留与撤回，不写入存档。<br>
+仅供学习参考与技术交流，禁止商业使用。<a href="../LICENSE" style="color:inherit">查看许可</a></footer>
 </main>
 <script src="../src/fleet25.js"></script>
 <script src="../src/battle25.js"></script>

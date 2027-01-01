@@ -1,5 +1,20 @@
 # 离线构建与资源接口
 
+本仓库提供《重装机兵 · 归潮》非官方 3D 重制版的游戏源码、界面和构建工具。项目自有内容仅供学习、研究和技术交流，禁止商业使用。请先阅读 [使用许可](../LICENSE) 和 [游戏介绍](../README.md)。
+
+## 首次获取源码
+
+Node.js 18+ 和 Python 3.9+，均只需标准库。两个仓库放在同一父目录。使用 ZIP 时请将底座文件夹改名为 Shanhai-Engine，或传入 `--engine`。
+
+```sh
+git clone --branch v1.0.0 https://github.com/534505892hero/Shanhai-Engine.git
+git clone https://github.com/534505892hero/Metal-Max-Return-Tide.git
+cd Metal-Max-Return-Tide
+node ../Shanhai-Engine/test.cjs
+node tests/commands.cjs
+python3 build.py --check
+```
+
 ## 依赖与目录
 
 使用 Python 3.9+ 和 Node.js 18+。第 26 版对应山海规则库 v1.0.0，参考提交 `5657c06dfaff6798e787c140f0e50864fb44a4d1`。构建器默认读取相邻目录的 package.json 和 engine 目录。检查版本字符串，不自动下载依赖。
@@ -10,6 +25,9 @@ workspace/
 │   ├── package.json
 │   └── engine/
 ├── Metal-Max-Return-Tide/
+│   ├── LICENSE
+│   ├── docs/
+│   ├── notices/
 │   ├── build.py
 │   ├── build.json
 │   ├── resources.json
@@ -22,7 +40,7 @@ workspace/
 
 在游戏仓库根目录执行以下任一种操作。指定的输出目录必须尚未存在，以避免覆盖已有游戏。
 
-### 只验证开源代码
+### 只验证公开源码
 
 ```sh
 node tests/commands.cjs
@@ -61,6 +79,6 @@ python3 build.py --resources ../local-resources --out dist-custom
 
 1. [build.json](../build.json) 中 scripts 的顺序决定了经典脚本的全局可见性。engine 引用底座，source 引用游戏源码，asset 只引用外部数据声明。
 2. extensions 在初始化之前按场景、车队、战斗、界面的顺序接入。旧文件名中的数字是模块演进记录。
-3. [web/index.html](../web/index.html) 是完整构建的模板。输出后同级 data 目录包含脚本、样式与资源。打开输出目录中的「重装机兵·归潮.html」开始游戏。
+3. [web/index.html](../web/index.html) 是完整构建的模板。输出后同级 data 目录包含脚本、样式与资源。打开输出目录中的「重装机兵·归潮.html」开始游戏。同目录的「游戏说明.md」包含玩法、操作和存档迁移方法，LICENSE 为项目使用许可，data 目录中保留依赖库的许可声明。
 4. 调整通用算法时先在底座新增用例。修改画面或命令提示时，确保不会改变伤害判定、弹药结算、随机数或存档键。
 5. 请将资源与个人存档放在仓库之外。默认 dist 目录已忽略。使用自定义输出路径时，在提交前核查 git status。
