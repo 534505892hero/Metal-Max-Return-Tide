@@ -1,0 +1,103 @@
+/* Canvas-independent type and focus tokens */
+:root{--paper26:#f6ecd7;--honey26:#ffc168;--ink26:#121d20;--edge26:#aabcb52e;--fog26:#b3c9c9}
+body #cover{isolation:isolate;overflow:auto;background-image:linear-gradient(90deg,#071319fa,#0a161bd1 26%,#0a181d20 68%),linear-gradient(0deg,#0b151ced,transparent 27%),url(f57153fc89a5e1ca.png)}
+body #cover main{z-index:1;position:relative}
+#rig26{pointer-events:none;position:absolute;right:-2%;width:64%;aspect-ratio:5/3;bottom:12%;background:url(convoy.webp) center/contain no-repeat;filter:contrast(1.12) saturate(1.16)}
+#serial26{position:absolute;bottom:4%;right:5%;font:600 12px ui-monospace,monospace;letter-spacing:2px;color:#ffe3ac}
+#serial26 span{color:#d5dfdb;font:13px system-ui;letter-spacing:1px}
+body #cover main small{color:#ffe2a5;letter-spacing:3px}
+body #cover h1{text-shadow:2px 3px 0 #7d422d,0 10px 44px #0007}
+body #cover h2{color:#ffc471}
+body #cover button{font-size:16px;letter-spacing:1px;background:#10232ad6;border:1px solid #dce5df45;min-width:260px;transition:background .15s,transform .15s;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%)}
+body #cover button.hot{background:linear-gradient(95deg,#ffca79,#ec9b49)}
+body #cover button:hover,body #cover button:focus-visible{transform:translateX(6px);background:#ffcf86;color:#231b10}
+body #loc,body #stats.hud,body #dock.hud,body #route26,body #contact26{background:linear-gradient(112deg,#101e22f7,#101b1edf);border:1px solid #c9dfd53d;box-shadow:0 6px 18px #07100d36;border-radius:4px;backdrop-filter:none;color:var(--paper26)}
+body #loc{padding:9px 17px 9px 10px;gap:8px;left:16px;top:16px}
+body #loc svg{width:37px}
+body #loc small{font:600 11px monospace;color:var(--honey26);letter-spacing:1.3px}
+body #loc h1{font-size:17px;letter-spacing:.08em}
+body #stats.hud{padding:9px;left:16px;bottom:16px}
+body #stats button{padding:5px 3px;border-top:1px solid var(--edge26);gap:7px}
+body #stats button span{color:var(--fog26)}
+body #stats .money{color:var(--fog26);padding:0 4px 6px}
+body #stats .money b{color:var(--honey26)}
+body #stats em{font-size:13px;color:#b2f3d5}
+body #dock.hud{padding:5px;gap:2px;bottom:16px;right:16px}
+body #dock.hud button{min-height:43px;font-size:14px;background:transparent;border:1px solid transparent;color:var(--paper26);padding:8px 11px;box-shadow:none}
+body #dock.hud button:is(:hover,:focus-visible),body #dock.hud #use{background:#ffbf6940;color:#ffcf82;border-color:#ffc55d77}
+body #dock.hud #use:hover{background:#ffcf82;color:#192530}
+body #dock.hud kbd,#keyrow26 kbd,#contact26 button:before{font:600 12px ui-monospace,monospace;border-radius:3px;padding:3px 5px;line-height:1;letter-spacing:0;background:#ced9d510;border:1px solid #c2cdc860;box-shadow:0 1px #9aa79e70;color:inherit;margin-right:6px}
+body #modal>section{background:linear-gradient(125deg,#1d292c 0%,#131e21 68%,#10191b);border:1px solid #b0bcb751;box-shadow:0 15px 65px #0007,inset 0 2px #deac60;color:var(--paper26)}
+body #modal #tag{color:#eab771;letter-spacing:.11em}
+body #modal #opts button:not(.hot){background-color:#253236;color:#ece9d9}
+body #modal #opts:has(button:focus) button.hot:not(:focus){background:#253236;color:#ece9d9;border-color:#a8b8b44d}
+body #modal #opts button:focus,body #modal #opts button:hover{background:#ffc570!important;color:#182427!important;outline:none}
+body #modal #opts button{min-height:42px}
+#keyrow26{color:#b3c5c6;font-size:13px;border-top:1px solid #c9dfd51f;padding:14px 0 1px;text-align:right;margin-top:16px}
+body:is(.manual5,.trading7,.picker9) #keyrow26,#modal:has(#target21,.vending20,.archive21) #keyrow26,#modal:has(#opts:empty) #keyrow26{display:none}
+body #route26{position:fixed;right:19px;top:186px;max-width:min(28vw,325px);font-size:14px;line-height:1.5;padding:8px 13px;border-right:3px solid var(--honey26);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body #contact26{position:fixed;left:50%;transform:translateX(-50%);bottom:124px;padding:3px;white-space:nowrap}
+#contact26 button{color:#ffe3ac;min-height:44px;background:transparent;border:0;font-size:15px;box-shadow:none}
+#contact26 #take26:before{content:'E'}
+#contact26 #next26:before{content:'Tab'}
+#contact26 button:hover,#route26:hover{background:#423722}
+body #labels button:is(.focus26,.alt26,.goal26,.gate26){color:transparent!important;overflow:hidden;text-indent:-500px;display:grid;place-items:center;pointer-events:none;padding:0;background:transparent;border:0;width:36px;height:36px;box-shadow:none}
+body #labels button:is(.focus26,.alt26,.goal26,.gate26):after{display:none}
+body #labels button:is(.focus26,.alt26,.goal26,.gate26):before{content:'';width:8px;height:8px;border:1px solid #fff5d4;background:#182225b3;transform:rotate(45deg);box-shadow:0 2px 4px #14141477;position:absolute}
+body #labels button:is(.focus26,.alt26){cursor:pointer;pointer-events:auto;width:44px;height:44px}
+body #labels button:is(.focus26,.goal26):before{width:12px;height:12px;background:#ffb449;outline:1px solid #ffdc94;outline-offset:3px}
+body #labels button.gate26:before{width:16px;height:16px;border:0;border-bottom:3px solid #ffcf86;border-right:3px solid #ffcf86;background:none;box-shadow:2px 2px 1px #25170085}
+body #labels button[hidden],body #contact26[hidden],body #route26[hidden]{display:none!important}
+body:has(#modal:not([hidden])) #keyrow26 kbd{color:var(--paper26)}
+@media(max-width:1020px){
+ body #dock.hud button{padding:5px 8px}body #dock.hud button kbd{display:none}
+ body #route26{top:134px;right:10px;max-width:36vw;font-size:13px}
+}
+@media(max-width:760px),(max-height:520px){
+ body #dock.hud button{min-height:44px}body #contact26{bottom:115px;max-width:88vw}
+ #contact26 button{padding:6px 10px}
+ #contact26 button:before,#keyrow26,#serial26{display:none}
+ body #route26{top:120px;max-width:46vw;font-size:12px;padding:6px 8px}
+ body #loc{top:9px;left:9px;max-width:66vw}
+ body #cover main{padding:15px 0}
+ body #cover h1{font-size:clamp(38px,10vw,54px)}
+ body #cover h2{font-size:26px;margin:4px 0}
+ body #cover button{padding:10px 14px;min-width:206px}
+ body #cover p{font-size:13px;margin:8px 0 14px}
+}
+@media(max-width:610px) and (orientation:portrait){
+ body #cover{align-items:start;background-position:center}
+ #rig26{width:100%;right:-6%;bottom:12%}
+ body #cover main{margin-top:7vh}
+ body #contact26{bottom:32%}
+}
+@media(prefers-reduced-motion:reduce){body #cover button{transition:none}}
+body #labels button.gate26:not([hidden]){font-size:13px!important;display:block;overflow:hidden;text-overflow:ellipsis;max-width:170px;width:auto;height:auto;text-indent:0;color:#ffe6b8!important;background:#101e22e8;border:1px solid #c2b0898a;padding:4px 10px;border-radius:3px;transform:translate(-50%,-155%)}
+body #labels button.gate26:before{display:none}
+body:has(.crBoard26) #keyrow26{display:none}
+@media(pointer:coarse),(max-width:760px){
+ body #pad6.hud{left:max(12px,env(safe-area-inset-left))!important;right:auto!important;bottom:max(12px,env(safe-area-inset-bottom))!important;width:88px;height:88px}
+ body #stats.hud{bottom:120px!important;pointer-events:auto}
+ body #dock.hud{left:auto!important;right:max(10px,env(safe-area-inset-right))!important;max-width:calc(100vw - 124px)!important;bottom:10px!important}
+ body #dock.hud button{min-height:44px!important}
+ body #dock.hud #car{display:none!important}
+ body #hint{bottom:35%;max-width:88vw;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:600px){
+ body #stats.hud{bottom:117px!important}
+ body #contact26{left:auto;right:12px;bottom:130px;transform:none;max-width:53vw;display:flex}
+ #contact26 #take26{min-width:0;overflow:hidden;text-overflow:ellipsis}
+ body #contact26 #next26{flex-shrink:0}
+ body #dock.hud{gap:3px!important;padding:3px}
+}
+@media(max-height:500px){
+ body #stats.hud{bottom:96px!important;transform:scale(.63);transform-origin:bottom left}
+ body #contact26{bottom:86px;left:52%}
+ body #route26{max-width:28vw;top:104px}
+}
+@media(max-width:690px){
+ body #dock.hud{grid-template:repeat(2,44px) / repeat(3,minmax(0,1fr))!important;grid-auto-flow:row!important}
+ body #dock.hud button{grid-column:auto!important;grid-row:auto!important}
+}
+body #route26:focus-visible,body #contact26 button:focus-visible{outline:2px solid var(--honey26)}
+@media(max-height:435px){body #cover{align-items:flex-start}body #cover main{margin-top:1vh}body #cover main small{margin-bottom:6px}}

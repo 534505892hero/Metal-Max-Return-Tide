@@ -1,0 +1,2 @@
+#line26:not([hidden]){position:fixed;top:8%;left:50%;transform:translateX(-50%);z-index:22;background:#391a12f2;color:#ffdfaa;border:1px solid #bf6034;border-left:5px solid #ffac50;border-right:5px solid #ffac50;letter-spacing:.05em;font:600 clamp(12px,1.24vw,17px) system-ui;padding:7px 13px;white-space:nowrap;border-radius:3px}
+@media(max-width:720px){#line26:not([hidden]){top:18%;padding:5px}}

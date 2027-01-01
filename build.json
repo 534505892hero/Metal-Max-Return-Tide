@@ -1,0 +1,326 @@
+{
+  "engine": "v1.0.0",
+  "scripts": [
+    {
+      "engine": "engine/core.js"
+    },
+    {
+      "source": "src/archive25.js"
+    },
+    {
+      "engine": "engine/space23.js"
+    },
+    {
+      "engine": "engine/expedition24.js"
+    },
+    {
+      "source": "src/landings23.js"
+    },
+    {
+      "engine": "engine/modules22.js"
+    },
+    {
+      "engine": "engine/station22.js"
+    },
+    {
+      "engine": "engine/shops22.js"
+    },
+    {
+      "engine": "engine/events.js"
+    },
+    {
+      "source": "src/terrain.js"
+    },
+    {
+      "source": "src/runtime.js"
+    },
+    {
+      "source": "src/scene.js"
+    },
+    {
+      "asset": "indoors.js",
+      "offset": 46884,
+      "size": 14987298,
+      "sha256": "b4390be65ccacdb57c6d75d0530baa022e268695c3e04c5be01e728f7181b13f"
+    },
+    {
+      "source": "src/regions.js"
+    },
+    {
+      "source": "src/buildings.js"
+    },
+    {
+      "asset": "caves.js",
+      "offset": 15050021,
+      "size": 16616,
+      "sha256": "c9d63c3ddce559c3202808631abf1c077eb33a0c8475ca0fac8b9794d88536af"
+    },
+    {
+      "source": "src/portals.js"
+    },
+    {
+      "source": "src/party.js"
+    },
+    {
+      "source": "src/systems.js"
+    },
+    {
+      "source": "src/battle.js"
+    },
+    {
+      "source": "src/drama.js"
+    },
+    {
+      "source": "src/encounters.js"
+    },
+    {
+      "source": "src/residents17.js"
+    },
+    {
+      "source": "src/convoy.js"
+    },
+    {
+      "source": "src/rescue.js"
+    },
+    {
+      "source": "src/facilities.js"
+    },
+    {
+      "source": "src/audio4.js"
+    },
+    {
+      "source": "src/motion.js"
+    },
+    {
+      "source": "src/locks.js"
+    },
+    {
+      "source": "src/fleet.js"
+    },
+    {
+      "asset": "fixtures.js",
+      "offset": 15208681,
+      "size": 228824,
+      "sha256": "0f1d50e8c827dea213b5242657ea72b18195b8bd630dfcf181e9abedbac2a8fd"
+    },
+    {
+      "asset": "rules5.js",
+      "offset": 15437507,
+      "size": 5181,
+      "sha256": "d1521c94af6243bd6b32f3c90b2d2f27540dcd124c621411a02467d1d81c133d"
+    },
+    {
+      "source": "src/world5.js"
+    },
+    {
+      "source": "src/panel5.js"
+    },
+    {
+      "engine": "engine/continuity.js"
+    },
+    {
+      "asset": "atlas6.js",
+      "offset": 15465279,
+      "size": 3713,
+      "sha256": "56f4c313e161a414bda314bce454522a2ce96074301f345abfc453c3d565dd5b"
+    },
+    {
+      "source": "src/world6.js"
+    },
+    {
+      "source": "src/garage6.js"
+    },
+    {
+      "source": "src/inventory6.js"
+    },
+    {
+      "source": "src/combat6.js"
+    },
+    {
+      "source": "src/controls6.js"
+    },
+    {
+      "engine": "engine/progression.js"
+    },
+    {
+      "source": "src/growth7.js"
+    },
+    {
+      "source": "src/commerce7.js"
+    },
+    {
+      "source": "src/staging7.js"
+    },
+    {
+      "engine": "engine/effects.js"
+    },
+    {
+      "source": "src/effects8.js"
+    },
+    {
+      "source": "src/field8.js"
+    },
+    {
+      "engine": "engine/presentation.js"
+    },
+    {
+      "source": "src/scale9.js"
+    },
+    {
+      "source": "src/models9.js"
+    },
+    {
+      "source": "src/foundry10.js"
+    },
+    {
+      "source": "src/forge11.js"
+    },
+    {
+      "source": "src/steel12.js"
+    },
+    {
+      "asset": "shadow13.js",
+      "offset": 15611061,
+      "size": 532613,
+      "sha256": "95462dd4e9ca5640cdd0b1fc0c3c2dc1d7803fc35e24d6b9fc9ad035f6bcf719"
+    },
+    {
+      "source": "src/legacy14.js"
+    },
+    {
+      "source": "src/fauna13.js"
+    },
+    {
+      "source": "src/hunts14.js"
+    },
+    {
+      "source": "src/sculpt15.js"
+    },
+    {
+      "source": "src/tactics14.js"
+    },
+    {
+      "source": "src/combat15.js"
+    },
+    {
+      "source": "src/armory13.js"
+    },
+    {
+      "source": "src/world9.js"
+    },
+    {
+      "source": "src/cast13.js"
+    },
+    {
+      "source": "src/arena9.js"
+    },
+    {
+      "source": "src/hangar9.js"
+    },
+    {
+      "source": "src/routes15.js"
+    },
+    {
+      "source": "src/frontier15.js"
+    },
+    {
+      "source": "src/world16.js"
+    },
+    {
+      "source": "src/discovery16.js"
+    },
+    {
+      "source": "src/quest16.js"
+    },
+    {
+      "source": "src/heights17.js"
+    },
+    {
+      "source": "src/traversal17.js"
+    },
+    {
+      "source": "src/district18.js"
+    },
+    {
+      "source": "src/hud18.js"
+    },
+    {
+      "source": "src/arsenal19.js"
+    },
+    {
+      "source": "src/crew19.js"
+    },
+    {
+      "source": "src/fauna19.js"
+    },
+    {
+      "source": "src/plasma19.js"
+    },
+    {
+      "source": "src/director19.js"
+    },
+    {
+      "source": "src/vending20.js"
+    },
+    {
+      "source": "src/interface21.js"
+    },
+    {
+      "source": "src/save21.js"
+    },
+    {
+      "source": "src/growth21.js"
+    },
+    {
+      "source": "src/manual21.js"
+    },
+    {
+      "source": "src/facilities22.js"
+    },
+    {
+      "source": "src/meki22.js"
+    },
+    {
+      "source": "src/shops22.js"
+    },
+    {
+      "source": "src/edition22.js"
+    },
+    {
+      "source": "src/field24.js"
+    },
+    {
+      "source": "src/office24.js"
+    },
+    {
+      "source": "src/mutation.js"
+    },
+    {
+      "source": "src/siege.js"
+    },
+    {
+      "source": "src/coherence.js"
+    },
+    {
+      "source": "src/world25.js"
+    },
+    {
+      "source": "src/fleet25.js"
+    },
+    {
+      "source": "src/battle25.js"
+    },
+    {
+      "source": "src/expedition25.js"
+    },
+    {
+      "source": "src/play.js"
+    }
+  ],
+  "extensions": [
+    "scenery26",
+    "crew26",
+    "combat26",
+    "hud26"
+  ]
+}

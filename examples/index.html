@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归潮 · 双人齐射训练台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101c20;color:#f3eee1;font:16px/1.65 system-ui,sans-serif}
+main{max-width:820px;padding:clamp(16px,5vw,55px);margin:5vh auto}
+header{border-top:3px solid #ffbd6a;padding-top:16px;display:flex;justify-content:space-between}
+small,em{color:#ffbd6a;font:600 13px monospace;letter-spacing:.1em}
+h1{font-size:clamp(28px,6vw,46px);margin:25px 0 0}p{color:#b3c8c9;margin:8px 0 24px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:12px}article{background:#1b3035;padding:18px}
+b{font:600 28px monospace;display:block}meter{display:block;width:100%;height:14px;accent-color:#67cebd}
+nav{display:flex;gap:8px;flex-wrap:wrap}button{color:inherit;border:1px solid #55777a;background:#1b3035;padding:12px;min-height:48px;font:inherit;cursor:pointer;flex:1 0 auto}
+button:hover,button:focus-visible{border-color:#ffc36e}button:first-child{background:#ffbd6a;color:#0f2227;font-weight:bold}
+button:disabled{opacity:.45;cursor:default}output{display:block;min-height:58px;padding-top:12px;color:#ffcc86}
+ol{padding-left:24px;color:#b6dad6}footer{margin-top:28px;border-top:1px solid #304b50;padding-top:16px;color:#96b1b1;font-size:14px}
+</style>
+<main>
+<header><small>归潮　/　训练台</small><em>26　灯火</em></header>
+<h1>一辆车，两道指令</h1>
+<p>驾驶员与同乘者共用弹仓。先让驾驶员齐射，再试着让同乘者发射 S-E。撤回后换一种分配方式。</p>
+<section>
+<article>主炮剩余<b id="gun"></b><meter id="g" max="2"></meter></article>
+<article>S-E 剩余<b id="se"></b><meter id="s" max="3"></meter></article>
+</section>
+<h2 id="turn"></h2>
+<nav><button data-action="salvo">齐射</button><button data-action="gun">主炮</button><button data-action="special">S-E</button><button data-action="mg">副炮</button><button id="undo">撤回</button></nav>
+<output role="status" id="notice"></output><ol id="orders"></ol>
+<footer>此处只演示预留与撤回。调用游戏的驾驶员绑定、齐射报价与弹仓计算，不写入存档。</footer>
+</main>
+<script src="../src/fleet25.js"></script>
+<script src="../src/battle25.js"></script>
+<script src="training.js"></script>
+<script>
+const sim=training(), by=id=>document.getElementById(id)
+const actors=['驾驶员','同乘者'], names={salvo:'齐射',gun:'主炮',special:'S-E',mg:'副炮'}
+function show(error=''){
+ const orders=sim.battle.orders, left=sim.left()
+ for(const [id,meter,max] of [['gun','g',2],['se','s',3]]){
+   by(id).textContent=left[id]+' / '+max
+   by(meter).value=left[id]
+ }
+ by('turn').textContent=orders.length===2?'两道指令已就绪':actors[orders.length]+'下令'
+ by('undo').disabled=!orders.length
+ for(const button of document.querySelectorAll('[data-action]'))button.disabled=orders.length===2
+ by('notice').textContent=error?error+'，本次未预留。':orders.length===2?'撤回可重新安排。':'齐射预留 1 发主炮和 2 发 S-E，副炮不占弹仓。'
+ by('orders').replaceChildren(...orders.map(({i,a,bill25})=>{
+   const li=document.createElement('li')
+   li.textContent=actors[i]+' · '+names[a]+'　主炮 −'+bill25.gun+'　S-E −'+bill25.se
+   return li
+ }))
+}
+for(const button of document.querySelectorAll('[data-action]'))button.onclick=()=>show(sim.add(button.dataset.action))
+by('undo').onclick=()=>{sim.undo();show()}
+show()
+</script>
+</html>

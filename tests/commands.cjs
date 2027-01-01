@@ -1,0 +1,26 @@
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const vm = require('node:vm')
+const ctx = vm.createContext({})
+for (const name of ['src/fleet25.js','src/battle25.js','examples/training.js']) {
+  vm.runInContext(fs.readFileSync(path.resolve(__dirname,'..',name),'utf8'),ctx,{filename:name})
+}
+const crew = ctx.training()
+const balance = () => [crew.left().gun,crew.left().se]
+assert.deepEqual(balance(),[2,3])
+assert.equal(crew.add('salvo'),'')
+assert.deepEqual(balance(),[1,1])
+assert.equal(crew.add('special'),'S-E 余弹不足')
+assert.equal(crew.battle.orders.length,1)
+assert.equal(crew.add('gun'),'')
+assert.deepEqual(balance(),[0,1])
+assert.equal(crew.battle.party[0].shells,2)
+assert.equal(crew.battle.party[0].se25,3)
+crew.undo()
+crew.undo()
+assert.deepEqual(balance(),[2,3])
+crew.battle.party[0].faults[0]=2
+assert.equal(crew.add('gun'),'主炮大破')
+assert.deepEqual(balance(),[2,3])
+console.log('PASS shared reserve, rejected orders, undo and faults')

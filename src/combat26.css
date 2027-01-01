@@ -1,0 +1,56 @@
+#sequence26,#cost26{position:absolute;pointer-events:none;display:flex;z-index:4;background:#142024eb;color:#f8e7c5;font:600 clamp(12px,1.04vw,17px)/1.5 system-ui;letter-spacing:.03em;box-sizing:border-box;border:1px solid #e8ba704f;box-shadow:0 3px 16px #0b151c44}
+#sequence26:empty,#cost26:empty{display:none}
+#sequence26{top:1.4%;left:50%;transform:translateX(-50%);max-width:68%;width:max-content;border-radius:3px}
+#sequence26>*{padding:.28em .84em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sequence26 strong{color:#cfdddf;flex:none;font-weight:500}
+#sequence26 span{border-left:1px solid #e8ba7055}
+#sequence26 .hostile26{color:#ffb697}
+#sequence26 .now26{color:#241700;background:#ffca75;font-weight:800}
+body #combat #notice:not(:empty){top:calc(1.4% + clamp(31px,2.55vw,46px));background:#152025ed;display:flex;max-width:73%;padding:.28em .6em;border-color:#ebc68e66;font-weight:600;font-size:clamp(12px,1.12vw,18px)}
+body #combat #notice span{padding:0 .75em}
+body #combat #notice span+span{border-inline-start:1px solid #967c58}
+#notice .lost26{color:#adb8b6}
+body #combat .red26{color:#ffac84}
+#cost26{left:1.35%;bottom:14%;padding:.5em .8em;max-width:21%;flex-direction:column;border-left:3px solid #e5a953}
+#cost26 strong{color:#ffcc7d}
+#cost26 small{color:#bcd4d3}
+body #combat #targets .focus26.lock:before{border-color:#ffc264;opacity:1}
+body #combat #targets button.lock:not(.focus26):before{border-color:#adeadc;opacity:.74}
+body #combat #targets button.lock:not(.focus26) span{border-color:#95dbcc}
+body #combat #wheel button.cmd18{gap:.45em;padding:0 5%;letter-spacing:0}
+body #combat #wheel button.cmd18:before{background:linear-gradient(110deg,#423a2de8,#182026ea 73%,#202a30ef)}
+body #combat #wheel button.cmd18:not(:hover):not(.sel){background:#b39d78a8}
+body #combat #wheel button.cmd18.sel:before{background:linear-gradient(112deg,#ffe1a2,#f3ac44)}
+body #combat #wheel button.cmd18.sel,body #combat #wheel button.cmd18:hover{color:#271605}
+body #combat #wheel button.cmd18 small{font-weight:550}
+#combat .damage26{position:absolute;font:900 clamp(18px,2vw,36px)/1 system-ui;color:#ffdf92;pointer-events:none;text-shadow:0 2px 3px #150b03,1px 0 2px #150b03,-1px 0 3px #150b03;z-index:3}
+@media(min-aspect-ratio:114/100){
+ body #combat:not([data-phase=end]) #wheel{width:clamp(156px,16.5vw,270px);right:1%;top:48%;gap:clamp(3px,.58vh,8px)}
+ body #combat #wheel button.cmd18{height:clamp(32px,5.62vh,57px)}
+}
+@media(max-height:550px) and (min-aspect-ratio:114/100){
+ body #combat:not([data-phase=end]) #wheel{max-height:72vh;overflow-y:auto;top:50%}
+ body #combat #wheel button.cmd18{height:clamp(23px,8vh,33px)}
+ #cost26{font-size:10px;bottom:15%;padding:3px}
+ body #combat #notice:not(:empty){font-size:11px;top:32px}
+ #sequence26>*{padding:.16em .5em}
+}
+@media(max-aspect-ratio:114/100){
+ #sequence26{max-width:96%;top:6.6%}
+ #sequence26>*{font-size:11px;padding:.22em .4em}
+ body #combat #notice:not(:empty){top:calc(6.6% + 26px);max-width:98%;font-size:11px;padding:3px 4px}
+ body #combat #notice span{padding:0 .42em}
+ body #combat #quick25{top:16%;left:2%;max-width:96%}
+ #cost26{left:2%;top:54%;bottom:auto;max-width:96%;padding:.25em .5em;flex-flow:row wrap;gap:.45em}
+ body #combat #targets button.lock span{font-size:11px;padding:.22em .35em}
+}
+@media(max-aspect-ratio:114/100){
+ #combat #cost26{bottom:calc(var(--cardH) + 2% + 42px + 22vh);top:auto;left:50%;width:max-content;transform:translateX(-50%);padding:.25em .62em;font-size:11px}
+ #combat[data-phase=aim] #cost26{bottom:calc(var(--cardH) + 2% + 42px + 6vh)}
+ #combat[data-phase=aim] #quick25{top:14%}
+}
+@media(min-aspect-ratio:114/100) and (max-height:520px){
+ #combat #quick25{top:18%;max-width:20%}
+ #combat #quick25 span{display:none}
+ #combat #wheel button.cmd18{flex-shrink:0}
+}
