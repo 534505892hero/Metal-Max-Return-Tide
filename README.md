@@ -2,6 +2,10 @@
 
 **《重装机兵》非官方 3D 同人重制版**　｜　废土冒险 RPG　｜　战车改装与回合制战斗
 
+[![沿海荒野的巨炮桥，三辆战车在桥头集结](docs/screenshots/bridge.jpg)](docs/screenshots/bridge.jpg)
+
+*巨炮桥前，三车集结。下方画面均截自第 26 版「灯火」实机，点击图片可查看原图。*
+
 拉多镇的修车厂刚刚开门。老爹还在车间里忙，你已经听说，镇南的旧车库里藏着一辆战车。
 
 你从这里踏上赏金猎人之路。在废土上找到第一辆战车「蚊式」，结识伙伴，组建自己的车队。去矿洞追查通缉犯，去废弃工厂找零件，或是把抛锚的战车拖回镇里。领了赏金，下一趟出发前，你会换上一门更重的主炮，还是给装甲多留一点载重？
@@ -16,7 +20,30 @@
 
 蚊式、02 号吉普、救护车、04 装甲车、05 野战坦克、M1、红狼号和 08 重型坦克都按车型分别建模。把吉普和重型坦克停在一起，能一眼看出车身比例、轮胎与履带的差别。在整备界面里，还能看到炮塔、负重轮和车载武器的安装位置。
 
+| 蚊式 | 02 号吉普 | 救护车 | 04 装甲车 |
+| :---: | :---: | :---: | :---: |
+| [![蚊式的 3D 整备预览](docs/screenshots/mosquito.jpg)](docs/screenshots/mosquito.jpg) | [![02 号吉普的 3D 整备预览](docs/screenshots/jeep.jpg)](docs/screenshots/jeep.jpg) | [![救护车的 3D 整备预览](docs/screenshots/medical.jpg)](docs/screenshots/medical.jpg) | [![04 装甲车的 3D 整备预览](docs/screenshots/carrier.jpg)](docs/screenshots/carrier.jpg) |
+| **05 野战坦克** | **M1** | **红狼号** | **08 重型坦克** |
+| [![05 野战坦克的 3D 整备预览](docs/screenshots/ranger.jpg)](docs/screenshots/ranger.jpg) | [![M1的 3D 整备预览](docs/screenshots/m1.jpg)](docs/screenshots/m1.jpg) | [![红狼号的 3D 整备预览](docs/screenshots/red.jpg)](docs/screenshots/red.jpg) | [![08 重型坦克的 3D 整备预览](docs/screenshots/heavy.jpg)](docs/screenshots/heavy.jpg) |
+
+*八张特写取自整备界面的模型窗口，使用同一观察角度。游戏会自动调整取景，各车的长、宽、高标在右上角。*
+
+### 在车库里试装和编队
+
 试装主炮、副炮和 S-E（特殊武器），可以旋转模型查看挂载效果，再对照载重和装甲上限决定是否换装。回到底盘工坊，还可以给爱车起名、换涂装，在扩容弹仓、增加齐射位、加装复合甲和轻量化之间选一项改造。
+
+| 红狼号的武器和装甲 | 蚊式试装主炮前后的属性变化 |
+| :---: | :---: |
+| [![红狼号的武器和装甲](docs/screenshots/hangar.jpg)](docs/screenshots/hangar.jpg) | [![蚊式试装主炮前后的属性变化](docs/screenshots/fit.jpg)](docs/screenshots/fit.jpg) |
+
+<details>
+<summary>查看队员换车和单兵武器试装</summary>
+
+| 编队时预览驾驶员换位 | 单兵装备与武器比较 |
+| :---: | :---: |
+| [![编队时预览驾驶员换位](docs/screenshots/crew.jpg)](docs/screenshots/crew.jpg) | [![单兵装备与武器比较](docs/screenshots/person.jpg)](docs/screenshots/person.jpg) |
+
+</details>
 
 **找到一辆车，未必就能把它开走。** 比如 05 号野战坦克缺了发动机和控制器。你可以在附近搜寻零件，就地装好，也可以先用另一辆战车把它拖回车库。
 
@@ -24,7 +51,28 @@
 
 沿着 **15 章主线**，你会从拉多镇一路走过海岸、雪地和裂谷，深入地下遗迹。公路上，三辆战车会沿领车的轨迹前进和倒车。遇到狭窄的井口，就把车停在外面，换上单兵装备徒步深入。返回地面时，地图上留着每辆车的编号和位置。
 
+| 拉多镇的修车厂与出镇道路 | 沿海荒野地图与编号车位 |
+| :---: | :---: |
+| [![拉多镇的修车厂与出镇道路](docs/screenshots/town.jpg)](docs/screenshots/town.jpg) | [![沿海荒野地图与编号车位](docs/screenshots/map.jpg)](docs/screenshots/map.jpg) |
+
 入夜后，循着招牌和门灯找修车厂。矿洞里，没开过的箱子泛着冷光。到了废弃地铁，有些路要靠主炮轰开裂壁才能继续前进。
+
+<details>
+<summary>展开探索图集 · 拉多镇、矿洞、工厂与山路</summary>
+
+| 拉多镇地图 | 入夜后的拉多镇 |
+| :---: | :---: |
+| [![拉多镇地图](docs/screenshots/local-map.jpg)](docs/screenshots/local-map.jpg) | [![入夜后的拉多镇](docs/screenshots/night.jpg)](docs/screenshots/night.jpg) |
+
+| 矿洞里的宝箱 | 战车工厂的传送带 |
+| :---: | :---: |
+| [![矿洞里的宝箱](docs/screenshots/mine.jpg)](docs/screenshots/mine.jpg) | [![战车工厂的传送带](docs/screenshots/factory.jpg)](docs/screenshots/factory.jpg) |
+
+| 山路上的车队 | 驶入巨炮射界，避开落点 |
+| :---: | :---: |
+| [![山路上的车队](docs/screenshots/exit.jpg)](docs/screenshots/exit.jpg) | [![驶入巨炮射界，避开落点](docs/screenshots/dodge.jpg)](docs/screenshots/dodge.jpg) |
+
+</details>
 
 ### 接下通缉令，带上巡路犬
 
@@ -36,7 +84,20 @@
 
 驶入巨炮桥的射界后，你仍能驾驶战车避开落点，选择冲过去接敌或撤回安全地带。进入回合制战斗后，看清炮口锁定了谁、主炮还有几轮开火，再决定抢先打断蓄力，还是集中火力拆掉侧舱。战后重返桥面，倒伏的巨炮仍在那里，可以下车调查。
 
+| 选择齐射目标，核对弹药消耗 | 命中巨炮与两侧炮舱 |
+| :---: | :---: |
+| [![选择齐射目标，核对弹药消耗](docs/screenshots/aim.jpg)](docs/screenshots/aim.jpg) | [![命中巨炮与两侧炮舱](docs/screenshots/salvo.jpg)](docs/screenshots/salvo.jpg) |
+
 队员可以分车出击，也可以同乘。**同一辆车上的两个人共用一个弹仓。** 驾驶员先下达齐射指令，同乘者能用的弹药就会减少。部件受损也会改变计划，主炮大破会停用，发动机损坏到无法行驶时，就得考虑战地抢修或牵引救援。
+
+<details>
+<summary>查看徒步作战画面</summary>
+
+[![小队下车后在室内作战](docs/screenshots/foot.jpg)](docs/screenshots/foot.jpg)
+
+</details>
+
+*部分截图使用测试队伍展示车型和战斗状态，装备、弹药与队员配置因存档而异。*
 
 ## 下载后可以体验什么
 
